@@ -1,14 +1,10 @@
 t = int(input())
-
-arr = []
-
+arr=[]
 for i in range(t):
-    n = int(input())
+    n=int(input())
     arr.append(n)
-
-target = int(input())
-
-def search(arr, target):
+target=int(input())
+def binarySearch(arr, target):
     i = 0
     j = len(arr) - 1
 
@@ -17,14 +13,12 @@ def search(arr, target):
 
         if arr[mid] == target:
             return mid
-
         elif arr[mid] < target:
             i = mid + 1
-
         else:
             j = mid - 1
 
     return -1
 
-result = search(arr, target)
+result = binarySearch(arr, target)
 print(result)

@@ -1,12 +1,12 @@
 t=int(input())
 arr=[]
 for i in range(t):
-    n=int(input())
-    arr.append(n)
-target = int(input())
+    x=input()
+    arr.append(x)
+target=input()
+
 for j in range(len(arr)):
     if arr[j]==target:
-        print("found")
-        break
-else:
-    print("not found")
+        print("target Found")
+    else:
+        print("target not found")
