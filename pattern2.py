@@ -1,5 +1,6 @@
-n=int(input("enter Number:"))
-for i in range(n+1):
-    for j in range(n+1):
+"""rectangle"""
+n=int(input())
+for i in range(n):
+    for j in range(n):
         print("*",end="")
     print()

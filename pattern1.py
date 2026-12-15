@@ -1,5 +1,6 @@
-n=int(input("enter Number:"))
-for i in range(n+1):
+"""right angled triangle"""
+n=int(input())
+for i in range(n):
     for j in range(i):
         print("*",end="")
     print()
